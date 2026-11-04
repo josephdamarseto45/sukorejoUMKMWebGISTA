@@ -2,9 +2,6 @@ import { getWisata } from "@/lib/data";
 import CatalogGrid from "@/components/CatalogGrid";
 import ContourDivider from "@/components/ContourDivider";
 
-// Data wisata dikelola lewat panel admin dan bisa berubah kapan saja, jadi
-// halaman ini dirender ulang di setiap request (tidak di-cache statis)
-// supaya penambahan/penghapusan data langsung terlihat.
 export const dynamic = "force-dynamic";
 
 export const metadata = {

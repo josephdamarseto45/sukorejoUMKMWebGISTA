@@ -181,7 +181,7 @@ export default function IsochronePanel({
           <div className="space-y-4">
             <div>
               <p className="text-sm font-semibold text-ink">
-                Analisis Multimoda
+                Analisis Antarmoda
               </p>
               <p className="mt-0.5 text-[11px] text-ink/45">
                 *Perbandingan waktu tempuh berdasarkan transportasi

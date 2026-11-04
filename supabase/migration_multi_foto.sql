@@ -1,14 +1,4 @@
--- =========================================================
--- Migrasi: Dukungan multi-foto (1-4 foto) untuk Wisata & UMKM
--- Jalankan di Supabase SQL Editor (Project > SQL Editor > New query)
--- Aman dijalankan berulang kali.
--- =========================================================
 
--- Kolom baru `foto_urls` menyimpan array URL foto (maksimal 4).
--- Kolom lama `foto_url` TETAP dipertahankan dan otomatis diisi dengan
--- foto pertama (cover) dari `foto_urls`, supaya bagian aplikasi yang
--- masih menampilkan satu foto saja (kartu katalog, popup peta) tidak
--- perlu diubah.
 alter table public.wisata add column if not exists foto_urls text[] not null default '{}';
 alter table public.umkm add column if not exists foto_urls text[] not null default '{}';
 

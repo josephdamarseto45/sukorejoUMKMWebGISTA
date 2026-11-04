@@ -1,6 +1,4 @@
-// Data contoh untuk Desa Wisata Sukorejo, Kec. Sambirejo, Kab. Sragen, Jawa Tengah.
-// Titik koordinat bersifat perkiraan (dummy) — ganti dengan data asli via Supabase
-// begitu tabel `wisata` dan `umkm` sudah diisi (lihat supabase/schema.sql).
+
 
 export const VILLAGE_CENTER = [-7.3565, 111.0485];
 

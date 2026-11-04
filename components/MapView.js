@@ -300,7 +300,7 @@ export default function MapView({
                   onClick={() => onSelectLocation(loc)}
                   className="mt-2 rounded-full bg-forest px-3 py-1 text-[11px] font-semibold text-paper"
                 >
-                  Jadikan tujuan multimoda
+                  Jadikan tujuan antarmoda
                 </button>
               </div>
             </Popup>

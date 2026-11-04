@@ -1,16 +1,12 @@
 import { NextResponse } from "next/server";
 
-// Hanya 3 moda yang ditampilkan ke pengguna (berjalan/bersepeda/berkendara)
-// — motor dan mobil sengaja digabung jadi satu pilihan "Berkendara" karena
-// ORS tidak punya profil khusus sepeda motor, dianggap mendekati mobil.
+
 const PROFILE_MAP = {
   walking: "foot-walking",
   cycling: "cycling-regular",
   car: "driving-car"
 };
 
-// Menghitung rute & durasi untuk satu atau beberapa moda sekaligus,
-// dipakai oleh panel "Analisis Multimoda".
 export async function POST(request) {
   try {
     const body = await request.json();

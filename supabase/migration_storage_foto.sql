@@ -1,12 +1,4 @@
--- =========================================================
--- Migrasi: Storage bucket untuk foto UMKM/Wisata
--- Jalankan di Supabase SQL Editor (Project > SQL Editor > New query)
--- Aman dijalankan berulang kali.
--- =========================================================
 
--- Bucket publik (foto boleh dilihat siapa saja tanpa login), tapi hanya
--- bisa diunggah/diubah/dihapus oleh admin yang sudah login (lihat
--- kebijakan storage.objects di bawah).
 insert into storage.buckets (id, name, public)
 values ('foto-lokasi', 'foto-lokasi', true)
 on conflict (id) do update set public = true;

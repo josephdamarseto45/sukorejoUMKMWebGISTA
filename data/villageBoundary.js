@@ -1,21 +1,4 @@
-// Batas administrasi Desa Sukorejo, Kec. Sambirejo, Kab. Sragen, Jawa Tengah.
-//
-// Sumber: Badan Informasi Geospasial (BIG) — data batas wilayah
-// kelurahan/desa resmi, diberikan langsung oleh admin dalam format
-// Shapefile (Admin.zip: Desa.shp/.dbf/.prj/.qmd) dan dikonversi ke GeoJSON
-// di sini. Proyeksi asli WGS 1984 (EPSG:4326), sama dengan yang dipakai
-// Leaflet, jadi tidak perlu reproject.
-//
-// Atribut asli dari shapefile: NAMOBJ="Sukorejo", WADMKC="Sambirejo",
-// WADMKK="Sragen", WADMPR="Jawa Tengah", LUAS=3.44 km².
-//
-// CATATAN: bounding box poligon ini (lat sekitar -7.50 s.d. -7.53, lng
-// sekitar 111.118 s.d. 111.154) berada agak jauh dari titik-titik contoh
-// wisata/UMKM & VILLAGE_CENTER di data/sampleData.js (sekitar lat -7.35,
-// lng 111.05) — datanya memang dummy/contoh (lihat komentar di
-// sampleData.js), jadi wajar belum presisi berada di dalam batas desa
-// yang sebenarnya. Sesuaikan titik lokasi & VILLAGE_CENTER kapan pun data
-// asli sudah tersedia.
+
 export const villageBoundary = {
   type: "Feature",
   properties: {

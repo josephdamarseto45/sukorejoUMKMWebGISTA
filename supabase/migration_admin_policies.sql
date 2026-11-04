@@ -1,7 +1,4 @@
--- =========================================================
--- Migrasi: tambah kebijakan RLS untuk insert/update/delete
--- Aman dijalankan berulang kali (drop dulu kalau sudah ada).
--- =========================================================
+
 
 drop policy if exists "Wisata dapat ditambah oleh admin login" on public.wisata;
 drop policy if exists "Wisata dapat diubah oleh admin login" on public.wisata;

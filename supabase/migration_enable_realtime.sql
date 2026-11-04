@@ -1,7 +1,4 @@
--- =========================================================
--- Migrasi: aktifkan Supabase Realtime untuk tabel wisata & umkm
--- Aman dijalankan berulang kali.
--- =========================================================
+
 do $$
 begin
   if not exists (

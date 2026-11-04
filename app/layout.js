@@ -25,7 +25,7 @@ const jbMono = JetBrains_Mono({
 export const metadata = {
   title: "Desa Wisata Sukorejo | WebGIS UMKM & Wisata",
   description:
-    "WebGIS Desa Wisata Sukorejo, Sambirejo, Sragen — peta interaktif UMKM & wisata desa lengkap dengan analisis isokron dan multimoda.",
+    "WebGIS Desa Wisata Sukorejo, Sambirejo, Sragen — peta interaktif UMKM & wisata desa lengkap dengan analisis isokron dan antarmoda.",
   keywords: [
     "Desa Wisata Sukorejo",
     "Sambirejo",

@@ -42,13 +42,7 @@ select:focus-visible {
   }
 }
 
-/* ---------- Leaflet custom marker & popup theming ---------- */
 
-/* Leaflet menaruh panes & kontrolnya dengan z-index internal tinggi
-   (hingga 1000). Tanpa stacking context sendiri, angka itu bisa "bocor"
-   dan menimpa elemen lain di halaman seperti Navbar sticky (z-40) saat
-   discroll. `isolate` mengunci z-index Leaflet supaya hanya berlaku di
-   dalam peta itu sendiri. */
 .leaflet-container {
   position: relative;
   z-index: 0;
@@ -97,15 +91,14 @@ select:focus-visible {
   background: #c89b3c;
 }
 
-/* ---------- Badge menit tempuh (Analisis Isokron) di atas tiap marker ---------- */
-/* ---------- Contour-line divider (signature decorative motif) ---------- */
+
 .contour-divider {
   width: 100%;
   height: 48px;
   display: block;
 }
 
-/* ---------- Modal fokus card katalog ---------- */
+
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -126,9 +119,7 @@ select:focus-visible {
   }
 }
 
-/* Denyut halus pada card katalog yang sedang difokuskan lewat tautan
-   langsung (mis. ?id=...), supaya pengguna langsung menyadari card mana
-   yang dituju di antara grid. */
+
 @keyframes cardHighlightPulse {
   0%,
   100% {
