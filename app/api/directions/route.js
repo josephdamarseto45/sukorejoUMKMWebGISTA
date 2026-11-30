@@ -1,5 +1,12 @@
 import { NextResponse } from "next/server";
 
+// URL lama api.openrouteservice.org sudah dihentikan (410 Gone). Gunakan host HeiGIT.
+// Bisa diganti lewat environment variable ORS_BASE_URL bila diperlukan.
+const ORS_BASE_URL = (
+  process.env.ORS_BASE_URL || "https://api.heigit.org/openrouteservice"
+).replace(/\/+$/, "");
+
+
 
 const PROFILE_MAP = {
   walking: "foot-walking",
@@ -34,7 +41,7 @@ export async function POST(request) {
       modes.map(async (mode) => {
         const profile = PROFILE_MAP[mode] || "foot-walking";
         const res = await fetch(
-          `https://api.openrouteservice.org/v2/directions/${profile}/geojson`,
+          `${ORS_BASE_URL}/v2/directions/${profile}/geojson`,
           {
             method: "POST",
             headers: {
